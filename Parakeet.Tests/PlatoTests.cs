@@ -74,6 +74,9 @@ namespace Ara3D.Parakeet.Tests
             "f()",
             "abc(123)",
             "f(g(), h())",
+            "List<Number>()",
+            "Box<Box<Number>>(Box<Number>(x)).Value",
+            "f(a < b, c > (d))",
             "p < 0.5 \r\n            ? 0.5 * easeIn(p * 2) \r\n            : 0.5 * easeOut(p * 2 - 1) + 0.5",
         };
 
