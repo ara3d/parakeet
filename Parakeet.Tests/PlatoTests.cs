@@ -77,6 +77,10 @@ namespace Ara3D.Parakeet.Tests
             "List<Number>()",
             "Box<Box<Number>>(Box<Number>(x)).Value",
             "f(a < b, c > (d))",
+            "f(1.0, high: 2.0)",
+            "x.F(high: b ? 1.0 : 2.0, low: 0.0)",
+            "b ? f(x: y) : g(x: y)",
+            "new Circle(Radius: 2.0, Center: p)",
             "p < 0.5 \r\n            ? 0.5 * easeIn(p * 2) \r\n            : 0.5 * easeOut(p * 2 - 1) + 0.5",
         };
 
